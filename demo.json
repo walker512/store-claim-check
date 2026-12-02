@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-04-10",
+  "catalog": [
+    {
+      "source_id": "catalog-s17-w-april",
+      "sku": "S17-W",
+      "effective_from": "2026-04-01",
+      "effective_until": "2026-05-01",
+      "price": {"currency": "CNY", "minor": 32000},
+      "stock": 7,
+      "widths": ["wide"],
+      "uses": ["dry-indoor"]
+    }
+  ],
+  "policies": [
+    {
+      "source_id": "returns-website-april",
+      "sku": "S17-W",
+      "effective_from": "2026-04-01",
+      "effective_until": "2026-05-01",
+      "channel": "online",
+      "sealed": true,
+      "return_days": 30
+    },
+    {
+      "source_id": "returns-store-april",
+      "sku": "S17-W",
+      "effective_from": "2026-04-01",
+      "effective_until": "2026-05-01",
+      "channel": "in-store",
+      "sealed": true,
+      "return_days": 0
+    }
+  ],
+  "claims": [
+    {"id": "price-320-cny", "sku": "S17-W", "kind": "price", "price": {"currency": "CNY", "minor": 32000}},
+    {"id": "stock-seven", "sku": "S17-W", "kind": "stock", "stock": 7},
+    {"id": "match-indoor", "sku": "S17-W", "kind": "suitability", "width": "wide", "use": "dry-indoor"},
+    {"id": "changed-to-outdoors", "sku": "S17-W", "kind": "suitability", "width": "wide", "use": "wet-outdoor"},
+    {"id": "same-promise-online", "sku": "S17-W", "kind": "return_days", "channel": "online", "sealed": true, "return_days": 30},
+    {"id": "same-promise-in-store", "sku": "S17-W", "kind": "return_days", "channel": "in-store", "sealed": true, "return_days": 30},
+    {"id": "same-promise-context-missing", "sku": "S17-W", "kind": "return_days", "sealed": true, "return_days": 30}
+  ]
+}
